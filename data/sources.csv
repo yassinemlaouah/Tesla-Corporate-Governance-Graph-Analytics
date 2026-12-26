@@ -1,0 +1,37 @@
+source_id,tier,access,title,url
+S01,A,page,Tesla 2026 proxy statement (opened through p.38),https://ir.tesla.com/_flysystem/s3/sec/000110465926116700/tm267596-1_def14a-gen.pdf
+S02,A,page,"8-K, 2025 annual meeting",https://www.sec.gov/Archives/edgar/data/1318605/000110465925108507/tm2530590d1_8k.htm
+S03,A,page,"8-K, 2024 annual meeting",https://www.sec.gov/Archives/edgar/data/1318605/000110465924071439/tm2413800d31_8k.htm
+S04,A,excerpt,"8-K, 2023 annual meeting",https://www.sec.gov/Archives/edgar/data/1318605/000156459023007379/tsla-8k_20230516.htm
+S05,A,excerpt,"8-K, 2022 annual meeting",https://www.sec.gov/Archives/edgar/data/1318605/000156459022028207/tsla-8k_20220804.htm
+S06,A,excerpt,"8-K, 2021 annual meeting",https://www.sec.gov/Archives/edgar/data/1318605/000156459021050737/tsla-8k_20211007.htm
+S07,A,excerpt,"8-K, 2018 annual meeting",https://www.sec.gov/Archives/edgar/data/0001318605/000156459018015129/tsla-8k_20180611.htm
+S08,A,excerpt,"8-K, March 2018 special meeting",https://www.sec.gov/Archives/edgar/data/0001318605/000156459018006479/tsla-8k_20180321.htm
+S09,A,excerpt,DEFA14A 2020 (director tenure),https://www.sec.gov/Archives/edgar/data/1318605/000156459020040039/tsla-defa14a_20200922.htm
+S10,A,excerpt,"Form S-1, 2010 (pre-IPO board)",https://www.sec.gov/Archives/edgar/data/0001318605/000119312510017054/ds1.htm
+S11,A,excerpt,DEF 14A 2012,https://www.sec.gov/Archives/edgar/data/1318605/000119312512162563/d333739ddef14a.htm
+S12,A,excerpt,"10-K/A FY2021 (committees, Mizuno)",https://ir.tesla.com/_flysystem/s3/sec/000156459022016871/tsla-10ka_20211231-gen.pdf
+S13,A,excerpt,"8-K, Hartung appointment",https://www.sec.gov/Archives/edgar/data/1318605/000162828025026148/tsla-20250515.htm
+S14,A,excerpt,"Tornetta v. Musk, Chancery post-trial opinion (30 Jan 2024)",https://law.justia.com/cases/delaware/court-of-chancery/2024/c-a-no-2018-0408-ksjm.html
+S15,A,excerpt,"In re Tesla Motors (SolarCity), Chancery pleading-stage opinion",https://www.courtlistener.com/opinion/4482174/in-re-tesla-motors-inc-stockholder-litigation/
+S16,A,excerpt,10-K FY2025 (litigation),https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm
+S17,A,excerpt,10-Q Q3 2023 (SolarCity litigation),https://www.sec.gov/Archives/edgar/data/1318605/000162828023034847/tsla-20230930.htm
+S18,A,excerpt,10-Q Q2 2026 (related parties),https://www.sec.gov/Archives/edgar/data/0001318605/000162828026049270/tsla-20260630.htm
+S19,A,excerpt,2025 CEO Interim Award 8-K,https://www.sec.gov/Archives/edgar/data/1318605/000110465925073263/tm2522385d1_8k.htm
+S20,B,excerpt,Tesla post: Mizuno joins board,https://www.tesla.com/en_PR/blog/tesla-welcomes-hiromichi-mizuno-new-independent-director-its-board
+S21,C,excerpt,Teslarati: Mizuno stepping down,https://www.teslarati.com/tesla-board-member-hiromichi-mizuno-stepping-down-shareholder-meeting/
+S22,C,excerpt,MarketScreener governance page,https://www.marketscreener.com/quote/stock/TESLA-INC-38965258/company-governance/
+S23,C,excerpt,Bloomberg: Kroeger replaces Kohler,https://www.bloomberg.com/news/articles/2012-12-18/tesla-motors-appoints-new-daimler-executive-on-board
+S24,B,excerpt,Stanford CGRI: Tesla governance to IPO,https://www.gsb.stanford.edu/sites/gsb/files/publication-pdf/cgri-closer-look-15-tesla.pdf
+S25,C,excerpt,Wikipedia: Tesla (board history),https://en.wikipedia.org/wiki/Tesla_Inc
+S26,C,excerpt,Kalkine: 2026 meeting 8-K results,https://kalkine.com/news/announcements/tesla-2026-annual-meeting-musk-denholm-straubel-elected
+S27,A,excerpt,"Shareholder complaint, 2019 (allegations only)",https://www.courthousenews.com/wp-content/uploads/2019/03/tesla.pdf
+S28,C,excerpt,FourWeekMBA summary of 2026 proxy related-party section,https://fourweekmba.com/ai-tesla-readies-optimus-v3-as-musks-pay-lists-1-million-bots/
+S29,C,excerpt,Quinn Emanuel note on Delaware Supreme Court ruling,https://www.quinnemanuel.com/the-firm/publications/delaware-supreme-court-reverses-139-billion-rescission-order-fully-restoring-elon-musk-s-compensation-package/
+S30,A,excerpt,"DEF 14A 2026, ownership and pledged shares",https://www.sec.gov/Archives/edgar/data/0001318605/000110465926116700/tm267596-1_def14a.htm
+S31,C,page,Electrek: 2025 related-party amounts from 10-K/A,https://electrek.co/2026/05/01/tesla-tsla-web-transactions-musk-companies-spacex-xai-10ka-2025/
+S32,C,page,24/7 Wall St (Yahoo): AI chip diversion suit status,https://finance.yahoo.com/technology/ai/articles/tesla-shareholders-allege-musk-diverted-032418492.html
+S33,A,excerpt,"8-K, SEC settlement terms (2018)",https://www.sec.gov/Archives/edgar/data/0001318605/000156459018024373/tsla-8k_20181016.htm
+S34,A,excerpt,Tornetta opinion (court PDF): director option gains,https://courts.delaware.gov/Opinions/Download.aspx?id=359340
+S35,C,excerpt,"Proxy exempt solicitation (NY State Comptroller, an opponent)",https://www.sec.gov/Archives/edgar/data/1318605/000121465925015407/i1028250px14a6g.htm
+S36,C,excerpt,Meridian: 2025 award vote and proxy adviser views,https://www.meridiancp.com/insights/tesla-shareholders-approve-2025-ceo-performance-award/

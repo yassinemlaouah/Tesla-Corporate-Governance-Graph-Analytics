@@ -1,0 +1,99 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d6" for="edge" attr.name="source" attr.type="string"/>
+<key id="d5" for="edge" attr.name="basis" attr.type="string"/>
+<key id="d4" for="edge" attr.name="state" attr.type="string"/>
+<key id="d3" for="edge" attr.name="tie" attr.type="string"/>
+<key id="d2" for="node" attr.name="musk" attr.type="boolean"/>
+<key id="d1" for="node" attr.name="kind" attr.type="string"/>
+<key id="d0" for="graph" attr.name="date" attr.type="string"/>
+<graph edgedefault="undirected"><data key="d0">2016-10</data>
+<node id="Elon Musk">
+  <data key="d1">musk</data>
+</node>
+<node id="Kimbal Musk">
+  <data key="d1">director</data>
+</node>
+<node id="Ira Ehrenpreis">
+  <data key="d1">director</data>
+</node>
+<node id="Antonio Gracias">
+  <data key="d1">director</data>
+</node>
+<node id="Steve Jurvetson">
+  <data key="d1">director</data>
+</node>
+<node id="Brad Buss">
+  <data key="d1">director</data>
+</node>
+<node id="Robyn Denholm">
+  <data key="d1">director</data>
+</node>
+<node id="SpaceX">
+  <data key="d1">org</data>
+  <data key="d2">True</data>
+</node>
+<node id="SolarCity">
+  <data key="d1">org</data>
+  <data key="d2">True</data>
+</node>
+<edge source="Elon Musk" target="Kimbal Musk" id="0">
+  <data key="d3">family</data>
+  <data key="d4">current</data>
+  <data key="d5">filing</data>
+  <data key="d6">S01</data>
+</edge>
+<edge source="Elon Musk" target="Antonio Gracias" id="0">
+  <data key="d3">personal</data>
+  <data key="d4">current</data>
+  <data key="d5">court_finding</data>
+  <data key="d6">S14</data>
+</edge>
+<edge source="Elon Musk" target="Antonio Gracias" id="1">
+  <data key="d3">financial</data>
+  <data key="d4">current</data>
+  <data key="d5">court_finding</data>
+  <data key="d6">S14</data>
+</edge>
+<edge source="Kimbal Musk" target="SpaceX" id="0">
+  <data key="d3">board_role</data>
+  <data key="d4">current</data>
+  <data key="d5">pleading</data>
+  <data key="d6">S27</data>
+</edge>
+<edge source="Antonio Gracias" target="SpaceX" id="0">
+  <data key="d3">board_role</data>
+  <data key="d4">current</data>
+  <data key="d5">court_finding</data>
+  <data key="d6">S14</data>
+</edge>
+<edge source="Antonio Gracias" target="SpaceX" id="1">
+  <data key="d3">investment</data>
+  <data key="d4">current</data>
+  <data key="d5">court_finding</data>
+  <data key="d6">S14</data>
+</edge>
+<edge source="Antonio Gracias" target="SolarCity" id="0">
+  <data key="d3">board_role</data>
+  <data key="d4">current</data>
+  <data key="d5">court_finding</data>
+  <data key="d6">S14;S15</data>
+</edge>
+<edge source="Steve Jurvetson" target="SpaceX" id="0">
+  <data key="d3">board_role</data>
+  <data key="d4">current</data>
+  <data key="d5">pleading</data>
+  <data key="d6">S15</data>
+</edge>
+<edge source="Brad Buss" target="SolarCity" id="0">
+  <data key="d3">executive_role</data>
+  <data key="d4">past</data>
+  <data key="d5">court_finding</data>
+  <data key="d6">S14</data>
+</edge>
+<edge source="Brad Buss" target="Robyn Denholm" id="0">
+  <data key="d3">recruitment</data>
+  <data key="d4">current</data>
+  <data key="d5">court_finding</data>
+  <data key="d6">S14</data>
+</edge>
+</graph></graphml>

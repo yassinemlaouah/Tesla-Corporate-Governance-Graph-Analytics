@@ -1,0 +1,28 @@
+snapshot_year,committee,person,source_id
+2011,Audit,Brad Buss,S24;S11
+2011,Audit,Antonio Gracias,S24;S11
+2011,Audit,Steve Jurvetson,S24;S11
+2011,Compensation,Brad Buss,S24;S11
+2011,Compensation,Ira Ehrenpreis,S24;S11
+2011,Compensation,Antonio Gracias,S24;S11
+2011,Nom & Gov,Brad Buss,S24
+2011,Nom & Gov,Ira Ehrenpreis,S24
+2011,Nom & Gov,Antonio Gracias,S24
+2018,Compensation,Ira Ehrenpreis,S14
+2018,Compensation,Brad Buss,S14
+2018,Compensation,Robyn Denholm,S14
+2018,Compensation,Antonio Gracias,S14
+2026,Audit,Robyn Denholm,S01
+2026,Audit,Joe Gebbia,S01
+2026,Audit,Jack Hartung,S01
+2026,Audit,James Murdoch,S01
+2026,Compensation,Ira Ehrenpreis,S01
+2026,Compensation,Robyn Denholm,S01
+2026,Compensation,Kathleen Wilson-Thompson,S01
+2026,Nom & Gov,Ira Ehrenpreis,S01
+2026,Nom & Gov,Robyn Denholm,S01
+2026,Nom & Gov,James Murdoch,S01
+2026,Nom & Gov,Kathleen Wilson-Thompson,S01
+2026,Disclosure Controls,Robyn Denholm,S01
+2026,Disclosure Controls,James Murdoch,S01
+2026,Disclosure Controls,Kathleen Wilson-Thompson,S01

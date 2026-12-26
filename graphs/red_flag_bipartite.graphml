@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="node" attr.name="bipartite" attr.type="long"/>
+<graph edgedefault="undirected"><node id="C01">
+  <data key="d0">1</data>
+</node>
+<node id="C02">
+  <data key="d0">1</data>
+</node>
+<node id="C03">
+  <data key="d0">1</data>
+</node>
+<node id="C04">
+  <data key="d0">1</data>
+</node>
+<node id="C05">
+  <data key="d0">1</data>
+</node>
+<node id="C06">
+  <data key="d0">1</data>
+</node>
+<node id="C07">
+  <data key="d0">1</data>
+</node>
+<node id="C08">
+  <data key="d0">1</data>
+</node>
+<node id="C09">
+  <data key="d0">1</data>
+</node>
+<node id="C10">
+  <data key="d0">1</data>
+</node>
+<node id="C11">
+  <data key="d0">1</data>
+</node>
+<node id="Elon Musk"/>
+<node id="Ira Ehrenpreis"/>
+<node id="Brad Buss"/>
+<node id="Robyn Denholm"/>
+<node id="Antonio Gracias"/>
+<node id="James Murdoch"/>
+<node id="Linda Johnson Rice"/>
+<node id="Kimbal Musk"/>
+<node id="Steve Jurvetson"/>
+<node id="JB Straubel"/>
+<node id="Kathleen Wilson-Thompson"/>
+<edge source="C01" target="Elon Musk"/>
+<edge source="C01" target="Ira Ehrenpreis"/>
+<edge source="C01" target="Brad Buss"/>
+<edge source="C01" target="Robyn Denholm"/>
+<edge source="C01" target="Antonio Gracias"/>
+<edge source="C01" target="James Murdoch"/>
+<edge source="C01" target="Linda Johnson Rice"/>
+<edge source="C02" target="Ira Ehrenpreis"/>
+<edge source="C02" target="Robyn Denholm"/>
+<edge source="C03" target="Elon Musk"/>
+<edge source="C04" target="Elon Musk"/>
+<edge source="C04" target="Kimbal Musk"/>
+<edge source="C04" target="Ira Ehrenpreis"/>
+<edge source="C04" target="Antonio Gracias"/>
+<edge source="C04" target="Steve Jurvetson"/>
+<edge source="C04" target="Brad Buss"/>
+<edge source="C04" target="Robyn Denholm"/>
+<edge source="C05" target="Elon Musk"/>
+<edge source="C05" target="JB Straubel"/>
+<edge source="C06" target="Elon Musk"/>
+<edge source="C06" target="Ira Ehrenpreis"/>
+<edge source="C07" target="Elon Musk"/>
+<edge source="C08" target="Elon Musk"/>
+<edge source="C08" target="Kimbal Musk"/>
+<edge source="C10" target="Elon Musk"/>
+<edge source="C10" target="Robyn Denholm"/>
+<edge source="C10" target="Kathleen Wilson-Thompson"/>
+<edge source="C11" target="Kimbal Musk"/>
+<edge source="C11" target="Ira Ehrenpreis"/>
+<edge source="C11" target="JB Straubel"/>
+</graph></graphml>

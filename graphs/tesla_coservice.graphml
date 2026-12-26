@@ -1,0 +1,318 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="weight" attr.type="double"/>
+<graph edgedefault="undirected"><node id="Elon Musk"/>
+<node id="Kimbal Musk"/>
+<node id="Ira Ehrenpreis"/>
+<node id="Antonio Gracias"/>
+<node id="Herbert Kohler"/>
+<node id="Steve Jurvetson"/>
+<node id="Ahmed Al Darmaki"/>
+<node id="Brad Buss"/>
+<node id="Harald Kroeger"/>
+<node id="Robyn Denholm"/>
+<node id="James Murdoch"/>
+<node id="Linda Johnson Rice"/>
+<node id="Larry Ellison"/>
+<node id="Kathleen Wilson-Thompson"/>
+<node id="Hiromichi Mizuno"/>
+<node id="Joe Gebbia"/>
+<node id="JB Straubel"/>
+<node id="Jack Hartung"/>
+<edge source="Elon Musk" target="Kimbal Musk">
+  <data key="d0">22.666666666666668</data>
+</edge>
+<edge source="Elon Musk" target="Ira Ehrenpreis">
+  <data key="d0">19.583333333333332</data>
+</edge>
+<edge source="Elon Musk" target="Antonio Gracias">
+  <data key="d0">14.416666666666666</data>
+</edge>
+<edge source="Elon Musk" target="Herbert Kohler">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="Elon Musk" target="Steve Jurvetson">
+  <data key="d0">11.25</data>
+</edge>
+<edge source="Elon Musk" target="Ahmed Al Darmaki">
+  <data key="d0">2.5833333333333335</data>
+</edge>
+<edge source="Elon Musk" target="Brad Buss">
+  <data key="d0">9.583333333333334</data>
+</edge>
+<edge source="Elon Musk" target="Robyn Denholm">
+  <data key="d0">12.333333333333334</data>
+</edge>
+<edge source="Elon Musk" target="James Murdoch">
+  <data key="d0">9.416666666666666</data>
+</edge>
+<edge source="Elon Musk" target="Linda Johnson Rice">
+  <data key="d0">1.9166666666666667</data>
+</edge>
+<edge source="Elon Musk" target="Larry Ellison">
+  <data key="d0">3.6666666666666665</data>
+</edge>
+<edge source="Elon Musk" target="Kathleen Wilson-Thompson">
+  <data key="d0">8.0</data>
+</edge>
+<edge source="Elon Musk" target="Hiromichi Mizuno">
+  <data key="d0">3.0833333333333335</data>
+</edge>
+<edge source="Elon Musk" target="Joe Gebbia">
+  <data key="d0">4.25</data>
+</edge>
+<edge source="Elon Musk" target="JB Straubel">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="Elon Musk" target="Jack Hartung">
+  <data key="d0">1.5</data>
+</edge>
+<edge source="Kimbal Musk" target="Ira Ehrenpreis">
+  <data key="d0">19.583333333333332</data>
+</edge>
+<edge source="Kimbal Musk" target="Antonio Gracias">
+  <data key="d0">14.416666666666666</data>
+</edge>
+<edge source="Kimbal Musk" target="Herbert Kohler">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="Kimbal Musk" target="Steve Jurvetson">
+  <data key="d0">11.25</data>
+</edge>
+<edge source="Kimbal Musk" target="Ahmed Al Darmaki">
+  <data key="d0">2.5833333333333335</data>
+</edge>
+<edge source="Kimbal Musk" target="Brad Buss">
+  <data key="d0">9.583333333333334</data>
+</edge>
+<edge source="Kimbal Musk" target="Robyn Denholm">
+  <data key="d0">12.333333333333334</data>
+</edge>
+<edge source="Kimbal Musk" target="James Murdoch">
+  <data key="d0">9.416666666666666</data>
+</edge>
+<edge source="Kimbal Musk" target="Linda Johnson Rice">
+  <data key="d0">1.9166666666666667</data>
+</edge>
+<edge source="Kimbal Musk" target="Larry Ellison">
+  <data key="d0">3.6666666666666665</data>
+</edge>
+<edge source="Kimbal Musk" target="Kathleen Wilson-Thompson">
+  <data key="d0">8.0</data>
+</edge>
+<edge source="Kimbal Musk" target="Hiromichi Mizuno">
+  <data key="d0">3.0833333333333335</data>
+</edge>
+<edge source="Kimbal Musk" target="Joe Gebbia">
+  <data key="d0">4.25</data>
+</edge>
+<edge source="Kimbal Musk" target="JB Straubel">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="Kimbal Musk" target="Jack Hartung">
+  <data key="d0">1.5</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Antonio Gracias">
+  <data key="d0">14.416666666666666</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Herbert Kohler">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Steve Jurvetson">
+  <data key="d0">11.25</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Ahmed Al Darmaki">
+  <data key="d0">2.5833333333333335</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Brad Buss">
+  <data key="d0">9.583333333333334</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Robyn Denholm">
+  <data key="d0">12.333333333333334</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="James Murdoch">
+  <data key="d0">9.416666666666666</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Linda Johnson Rice">
+  <data key="d0">1.9166666666666667</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Larry Ellison">
+  <data key="d0">3.6666666666666665</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Kathleen Wilson-Thompson">
+  <data key="d0">8.0</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Hiromichi Mizuno">
+  <data key="d0">3.0833333333333335</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Joe Gebbia">
+  <data key="d0">4.25</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="JB Straubel">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="Ira Ehrenpreis" target="Jack Hartung">
+  <data key="d0">1.5</data>
+</edge>
+<edge source="Antonio Gracias" target="Herbert Kohler">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="Antonio Gracias" target="Steve Jurvetson">
+  <data key="d0">11.25</data>
+</edge>
+<edge source="Antonio Gracias" target="Ahmed Al Darmaki">
+  <data key="d0">2.5833333333333335</data>
+</edge>
+<edge source="Antonio Gracias" target="Brad Buss">
+  <data key="d0">9.583333333333334</data>
+</edge>
+<edge source="Antonio Gracias" target="Robyn Denholm">
+  <data key="d0">7.166666666666667</data>
+</edge>
+<edge source="Antonio Gracias" target="James Murdoch">
+  <data key="d0">4.25</data>
+</edge>
+<edge source="Antonio Gracias" target="Linda Johnson Rice">
+  <data key="d0">1.9166666666666667</data>
+</edge>
+<edge source="Antonio Gracias" target="Larry Ellison">
+  <data key="d0">2.8333333333333335</data>
+</edge>
+<edge source="Antonio Gracias" target="Kathleen Wilson-Thompson">
+  <data key="d0">2.8333333333333335</data>
+</edge>
+<edge source="Antonio Gracias" target="Hiromichi Mizuno">
+  <data key="d0">1.5</data>
+</edge>
+<edge source="Herbert Kohler" target="Steve Jurvetson">
+  <data key="d0">3.5</data>
+</edge>
+<edge source="Herbert Kohler" target="Ahmed Al Darmaki">
+  <data key="d0">2.5833333333333335</data>
+</edge>
+<edge source="Herbert Kohler" target="Brad Buss">
+  <data key="d0">3.0833333333333335</data>
+</edge>
+<edge source="Steve Jurvetson" target="Ahmed Al Darmaki">
+  <data key="d0">2.5833333333333335</data>
+</edge>
+<edge source="Steve Jurvetson" target="Brad Buss">
+  <data key="d0">9.583333333333334</data>
+</edge>
+<edge source="Steve Jurvetson" target="Robyn Denholm">
+  <data key="d0">6.083333333333333</data>
+</edge>
+<edge source="Steve Jurvetson" target="James Murdoch">
+  <data key="d0">3.1666666666666665</data>
+</edge>
+<edge source="Steve Jurvetson" target="Linda Johnson Rice">
+  <data key="d0">1.9166666666666667</data>
+</edge>
+<edge source="Steve Jurvetson" target="Larry Ellison">
+  <data key="d0">1.75</data>
+</edge>
+<edge source="Steve Jurvetson" target="Kathleen Wilson-Thompson">
+  <data key="d0">1.75</data>
+</edge>
+<edge source="Steve Jurvetson" target="Hiromichi Mizuno">
+  <data key="d0">0.4166666666666667</data>
+</edge>
+<edge source="Ahmed Al Darmaki" target="Brad Buss">
+  <data key="d0">2.4166666666666665</data>
+</edge>
+<edge source="Brad Buss" target="Robyn Denholm">
+  <data key="d0">4.833333333333333</data>
+</edge>
+<edge source="Brad Buss" target="James Murdoch">
+  <data key="d0">1.9166666666666667</data>
+</edge>
+<edge source="Brad Buss" target="Linda Johnson Rice">
+  <data key="d0">1.9166666666666667</data>
+</edge>
+<edge source="Brad Buss" target="Larry Ellison">
+  <data key="d0">0.5</data>
+</edge>
+<edge source="Brad Buss" target="Kathleen Wilson-Thompson">
+  <data key="d0">0.5</data>
+</edge>
+<edge source="Robyn Denholm" target="James Murdoch">
+  <data key="d0">9.416666666666666</data>
+</edge>
+<edge source="Robyn Denholm" target="Linda Johnson Rice">
+  <data key="d0">1.9166666666666667</data>
+</edge>
+<edge source="Robyn Denholm" target="Larry Ellison">
+  <data key="d0">3.6666666666666665</data>
+</edge>
+<edge source="Robyn Denholm" target="Kathleen Wilson-Thompson">
+  <data key="d0">8.0</data>
+</edge>
+<edge source="Robyn Denholm" target="Hiromichi Mizuno">
+  <data key="d0">3.0833333333333335</data>
+</edge>
+<edge source="Robyn Denholm" target="Joe Gebbia">
+  <data key="d0">4.25</data>
+</edge>
+<edge source="Robyn Denholm" target="JB Straubel">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="Robyn Denholm" target="Jack Hartung">
+  <data key="d0">1.5</data>
+</edge>
+<edge source="James Murdoch" target="Linda Johnson Rice">
+  <data key="d0">1.9166666666666667</data>
+</edge>
+<edge source="James Murdoch" target="Larry Ellison">
+  <data key="d0">3.6666666666666665</data>
+</edge>
+<edge source="James Murdoch" target="Kathleen Wilson-Thompson">
+  <data key="d0">8.0</data>
+</edge>
+<edge source="James Murdoch" target="Hiromichi Mizuno">
+  <data key="d0">3.0833333333333335</data>
+</edge>
+<edge source="James Murdoch" target="Joe Gebbia">
+  <data key="d0">4.25</data>
+</edge>
+<edge source="James Murdoch" target="JB Straubel">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="James Murdoch" target="Jack Hartung">
+  <data key="d0">1.5</data>
+</edge>
+<edge source="Linda Johnson Rice" target="Larry Ellison">
+  <data key="d0">0.5</data>
+</edge>
+<edge source="Linda Johnson Rice" target="Kathleen Wilson-Thompson">
+  <data key="d0">0.5</data>
+</edge>
+<edge source="Larry Ellison" target="Kathleen Wilson-Thompson">
+  <data key="d0">3.6666666666666665</data>
+</edge>
+<edge source="Larry Ellison" target="Hiromichi Mizuno">
+  <data key="d0">2.3333333333333335</data>
+</edge>
+<edge source="Kathleen Wilson-Thompson" target="Hiromichi Mizuno">
+  <data key="d0">3.0833333333333335</data>
+</edge>
+<edge source="Kathleen Wilson-Thompson" target="Joe Gebbia">
+  <data key="d0">4.25</data>
+</edge>
+<edge source="Kathleen Wilson-Thompson" target="JB Straubel">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="Kathleen Wilson-Thompson" target="Jack Hartung">
+  <data key="d0">1.5</data>
+</edge>
+<edge source="Hiromichi Mizuno" target="Joe Gebbia">
+  <data key="d0">0.6666666666666666</data>
+</edge>
+<edge source="Joe Gebbia" target="JB Straubel">
+  <data key="d0">3.5833333333333335</data>
+</edge>
+<edge source="Joe Gebbia" target="Jack Hartung">
+  <data key="d0">1.5</data>
+</edge>
+<edge source="JB Straubel" target="Jack Hartung">
+  <data key="d0">1.5</data>
+</edge>
+</graph></graphml>

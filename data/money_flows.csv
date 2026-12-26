@@ -1,0 +1,11 @@
+year,payer,payee,usd_m,kind,source_id
+2025,xAI,Tesla,430.1,sales (mainly Megapack),S31
+2025,SpaceX,Tesla,143.3,sales (mainly vehicles),S31
+2025,Redwood,Tesla,12.9,scrap (cost reduction),S31
+2025,Tesla,SpaceX,11.8,agreements + aircraft,S31
+2025,Tesla,xAI,4.0,consulting/support,S31
+2025,Tesla,X,3.3,advertising,S31
+2025,Tesla,Boring Co,0.9,commercial,S31
+2025,Tesla,Musk security firm,4.8,security,S31
+2025,Tesla,Redwood,3.3,purchases,S31
+2026,Tesla,SpaceX,2000,equity investment (via xAI),S18

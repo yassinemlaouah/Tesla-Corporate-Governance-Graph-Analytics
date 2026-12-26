@@ -1,0 +1,19 @@
+person,start,end,status,last_confirmed,source_id,note
+Elon Musk,2004-04,,serving,2026-12,S01;S09,Chair 2004-2018; CEO since 2008-10
+Kimbal Musk,2004-04,,serving,2026-12,S01;S09,
+Ira Ehrenpreis,2007-05,,serving,2026-12,S01;S10,
+Antonio Gracias,2007-05,2021-10,ended,2021-10,S09;S22,End date from S22
+Herbert Kohler,2009-05,2012-12,ended,2012-12,S10;S23,Daimler representative
+Steve Jurvetson,2009-06,2020-09,ended,2020-09,S09;S22,Leave 2017-11 to 2019-04; end month approximate (sources say Aug-Sep 2020)
+Ahmed Al Darmaki,2009-09,,end_unknown,2012-04,S10;S11,
+Brad Buss,2009-11,2019-06,ended,2019-06,S10;S09,
+Harald Kroeger,2012-12,,end_unknown,2012-12,S23,Replaced Kohler
+Robyn Denholm,2014-08,,serving,2026-12,S01,Chair since 2018-11
+James Murdoch,2017-07,,serving,2026-12,S01,
+Linda Johnson Rice,2017-07,2019-06,ended,2019-06,S09;S22,
+Larry Ellison,2018-12,2022-08,ended,2022-08,S25,
+Kathleen Wilson-Thompson,2018-12,,serving,2026-12,S01,
+Hiromichi Mizuno,2020-04,2023-05,ended,2023-05,S20;S21,
+Joe Gebbia,2022-09,,serving,2026-12,S01;S25,Year from S01; month approximate
+JB Straubel,2023-05,,serving,2026-12,S01,Tesla CTO 2005-2019
+Jack Hartung,2025-06,,serving,2026-12,S13;S01,

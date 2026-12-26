@@ -1,0 +1,28 @@
+year,kind,item,votes_for,votes_against,outcome_note,source_id
+2018,director,Antonio Gracias,91793398,11248751,,S07
+2018,director,James Murdoch,93272161,9681802,,S07
+2018,director,Kimbal Musk,97015554,6038489,,S07
+2021,director,James Murdoch,411565464,175158627,,S06
+2021,director,Kimbal Musk,473486890,117345144,,S06
+2022,director,Ira Ehrenpreis,422083489,237576620,,S05
+2022,director,Kathleen Wilson-Thompson,450788965,208928959,,S05
+2023,director,Elon Musk,1804966970,86064052,,S04
+2023,director,Robyn Denholm,1399563540,482406961,,S04
+2023,director,JB Straubel,1629080812,261498153,,S04
+2024,director,James Murdoch,1568468453,710657343,,S03
+2024,director,Kimbal Musk,1814064783,468987640,,S03
+2025,director,Ira Ehrenpreis,1594744259,858829029,,S02
+2025,director,Joe Gebbia,2141079061,310503173,,S02
+2025,director,Kathleen Wilson-Thompson,1924321801,529031020,,S02
+2026,director,Elon Musk,2778822992,127947151,,S26
+2026,director,Robyn Denholm,2194458453,709659884,,S26
+2026,director,JB Straubel,2719536306,186026241,,S26
+2021,proposal,Reduce director terms to 2 years,590125430,2685981,failed: needed 66.7% of outstanding,S06
+2021,proposal,Remove supermajority voting,358741943,38348031,failed: needed 66.7% of outstanding,S06
+2022,proposal,Reduce director terms to 2 years,658920067,2368893,failed: needed 66.7% of outstanding,S05
+2024,proposal,Ratify 2018 CEO award,1760780650,528908419,passed,S03
+2024,proposal,Move incorporation to Texas,2000873803,293910071,passed,S03
+2024,proposal,Shareholder: one-year director terms,1231680337,1044766276,"advisory, passed",S03
+2025,proposal,2025 CEO performance award,1892235822,564940908,passed,S02
+2025,proposal,Remove supermajority voting,1309549644,955682310,failed,S02
+2025,proposal,Shareholder: elect directors annually,1328135664,1118920427,passed (advisory),S02

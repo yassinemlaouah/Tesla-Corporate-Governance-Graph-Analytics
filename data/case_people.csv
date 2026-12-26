@@ -1,0 +1,31 @@
+case_id,person,role
+C01,Elon Musk,beneficiary
+C01,Ira Ehrenpreis,approved
+C01,Brad Buss,approved
+C01,Robyn Denholm,approved
+C01,Antonio Gracias,approved
+C01,James Murdoch,approved
+C01,Linda Johnson Rice,approved
+C02,Ira Ehrenpreis,pay cited by court
+C02,Robyn Denholm,pay cited by court
+C03,Elon Musk,subject
+C04,Elon Musk,"defendant, won"
+C04,Kimbal Musk,"defendant, settled"
+C04,Ira Ehrenpreis,"defendant, settled"
+C04,Antonio Gracias,"defendant, settled"
+C04,Steve Jurvetson,"defendant, settled"
+C04,Brad Buss,"defendant, settled"
+C04,Robyn Denholm,"defendant, settled"
+C05,Elon Musk,controls counterparties
+C05,JB Straubel,runs counterparty
+C06,Elon Musk,controls counterparty
+C06,Ira Ehrenpreis,later joined counterparty board
+C07,Elon Musk,subject
+C08,Elon Musk,pledger
+C08,Kimbal Musk,pledger
+C10,Elon Musk,beneficiary
+C10,Robyn Denholm,special committee
+C10,Kathleen Wilson-Thompson,special committee
+C11,Kimbal Musk,linked director
+C11,Ira Ehrenpreis,linked director
+C11,JB Straubel,linked director

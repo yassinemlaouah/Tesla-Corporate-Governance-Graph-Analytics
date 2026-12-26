@@ -1,0 +1,20 @@
+person,target,target_type,tie_type,from,to,basis,source_id,detail
+Kimbal Musk,Elon Musk,person,family,2004-04,,filing,S01,Brothers
+Antonio Gracias,Elon Musk,person,personal,2007-05,2021-10,court_finding,S14,"Long friendship, family vacations"
+James Murdoch,Elon Musk,person,personal,2017-07,2018-01,court_finding,S14,Family vacations before joining; finding speaks to 2018 grant
+Antonio Gracias,Elon Musk,person,financial,2016-01,2018-01,court_finding,S14,Elon and Kimbal Musk invested in Gracias's ventures
+Antonio Gracias,SpaceX,org,board_role,2016-01,2018-01,court_finding,S14,SpaceX director
+Antonio Gracias,SolarCity,org,board_role,2016-01,2016-11,court_finding,S14;S15,SolarCity director until acquisition
+Antonio Gracias,SpaceX,org,investment,2016-01,2018-01,court_finding,S14,Part of >$1bn in Musk-controlled entities
+Kimbal Musk,SpaceX,org,board_role,2016-01,2019-03,pleading,S27,Also listed as past board role in S01
+Steve Jurvetson,SpaceX,org,board_role,2009-06,2017-12,pleading,S15,SpaceX director
+Ira Ehrenpreis,SpaceX,org,investment,2017-01,2024-01,court_finding,S14,Ehrenpreis/DBL investments
+Ira Ehrenpreis,SpaceX,org,board_role,2026-02,,filing,S01,Joined SpaceX board Feb 2026
+Brad Buss,SolarCity,org,executive_role,2014-01,2016-02,court_finding,S14,CFO
+JB Straubel,SolarCity,org,board_role,2006-08,2016-11,filing,S01,While Tesla CTO; before joining Tesla board
+JB Straubel,Redwood Materials,org,executive_role,2023-05,,filing,S01,Founder/CEO; Tesla does business with Redwood (S18)
+Herbert Kohler,Daimler,org,executive_role,2009-05,2012-12,filing,S10;S11,Daimler was an investor
+Harald Kroeger,Daimler,org,executive_role,2012-12,2012-12,filing,S23,Press report of a filing
+Jack Hartung,Chipotle,org,executive_role,2025-06,2026-03,filing,S01,Senior adviser; executive before joining board
+Kimbal Musk,Chipotle,org,board_role,,,filing,S01,"Past board seat, dates not given: excluded from dated snapshots"
+Robyn Denholm,Brad Buss,person,recruitment,2014-08,2019-06,court_finding,S14,Buss recruited Denholm; professional acquaintance
